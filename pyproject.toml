@@ -17,7 +17,7 @@ dependencies = [
     "httpx>=0.27",
     "aiolimiter>=1.1",
     "openai>=1.40",
-    "sentence-transformers>=2.7",
+    "sentence-transformers>=6.3.0",
     "pyyaml>=6.0",
     "trafilatura>=1.12",
     "python-dotenv>=1.0",
@@ -29,13 +29,16 @@ dev = [
     "pytest-asyncio>=0.23",
     "ruff>=0.5",
     "mypy>=1.10",
+    "types-PyYAML>=6.0.12",
+    # Trafilatura probes urllib3 SOCKS support at import time.
+    "urllib3[socks]>=2",
 ]
 pdf = [
     "pymupdf>=1.24",
 ]
 otel = [
-    "opentelemetry-sdk>=1.24",
-    "opentelemetry-exporter-otlp-proto-grpc>=1.24",
+    "opentelemetry-sdk>=1.45.3",
+    "opentelemetry-exporter-otlp-proto-grpc>=1.45.3",
 ]
 
 [project.scripts]
